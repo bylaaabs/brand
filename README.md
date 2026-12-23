@@ -66,3 +66,7 @@ generated/
 3. pull request. every consumer imports this repo as a git submodule and moves its pointer when it wants: `ui-web` (and every web through it), `brand.laaabs.com`, each app, the native kits when they exist.
 
 `scripts/render-wordmark.swift` sets a new product wordmark from outfit's outlines, tight, the way every one here was made.
+
+## licence
+
+the code and the design tokens (`scripts/`, `tokens/`, `generated/tokens/`) are under the [apache license 2.0](LICENSE); see [NOTICE](NOTICE) for exactly what that covers. the names, wordmarks, icons and the rest of the assets are trademarks of laaabs. and are not covered by it: see [TRADEMARKS.md](TRADEMARKS.md) for what you may do with them.
