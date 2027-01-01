@@ -1,0 +1,10 @@
+laaabs. brand
+copyright 2026 laaabs.
+
+the apache license, version 2.0 (see LICENSE) covers only the code and the design tokens in this repository:
+
+- `scripts/`
+- `tokens/tokens.json` and `generated/tokens/`
+- `package.json`
+
+everything else is a brand asset and is not licensed under it: the official folders (`laaabs/` and one folder per product), `drafts/`, and every other file in `generated/`, including the wordmark data in `generated/wordmarks.ts` and `generated/swift/`. the names and marks are trademarks of laaabs. see TRADEMARKS.md for what you may do with them.
